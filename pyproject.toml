@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fraun"
+version = "0.1.0"
+description = "Multimodal spectrum index builder and query encoder"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.26", "safetensors>=0.5", "huggingface-hub>=1", "torch>=2.6", "torchvision>=0.21", "Pillow>=10", "transformers>=5.19,<6"]
+
+[project.scripts]
+fraun = "fraun.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["python"]
